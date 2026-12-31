@@ -74,3 +74,11 @@ const cp=$('.comp2'),tx=$('span',cp),diz=t=>{tx.textContent=t;setTimeout(()=>tx.
 cp.addEventListener('click',async()=>{const url=cp.dataset.link;try{if(navigator.share&&matchMedia('(pointer:coarse)').matches){await navigator.share({title:document.title,url});return}await navigator.clipboard.writeText(url);diz('Link copiado')}catch(e){if(e.name!=='AbortError')diz('Copie pelo navegador')}})}
 // prints dos resultados: abrem ampliados
 $$('[data-print]').forEach(b=>b.addEventListener('click',()=>{const d=document.createElement('dialog'),c=document.createElement('header'),h=document.createElement('h2'),x=document.createElement('button'),g=document.createElement('div');d.className='prv';h.textContent=$('b',b).textContent;d.setAttribute('aria-label','Prints do Clarity de '+h.textContent);x.type='button';x.textContent='Fechar';x.addEventListener('click',()=>d.close());$$('img',b).forEach(i=>{const n=i.cloneNode();n.loading='eager';g.append(n)});c.append(h,x);d.append(c,g);d.addEventListener('click',e=>{if(e.target===d)d.close()});d.addEventListener('close',()=>d.remove());document.body.append(d);d.showModal()}));
+// entrada dos elementos: cada um sobe com suavidade quando aparece na tela, uma vez só
+if(!calmo&&'IntersectionObserver' in window&&Element.prototype.animate){
+const alvos=$$('main :is(.tit,.mos>li,.passo,.cp,.lcs>li,.pl,.bento>.card:not(.foto),.fases>.card,.regua,.pn,.quiz,.tres>*,.dois>*,.quatro>*,.rst,.rsl,.rsd,.rsh,.rsp>*,.ind,.pts,.traj,.split>div:first-child,.perg>details,.tl3,.arti aside,.texto>*),.rod .rc').filter(e=>e.getBoundingClientRect().top>innerHeight*.92&&!e.parentElement.closest('.vem')&&(e.classList.add('vem'),true));
+const mostra=(e,d=0)=>{if(!e.classList.contains('vem'))return;e.classList.remove('vem');e.animate([{opacity:0,translate:'0 38px'},{}],{duration:850,delay:d,easing:'cubic-bezier(.2,.75,.2,1)',fill:'backwards'})};
+const vigia=new IntersectionObserver(l=>{let n=0;l.filter(x=>x.isIntersecting||x.boundingClientRect.top<0).forEach(x=>{vigia.unobserve(x.target);x.isIntersecting?mostra(x.target,Math.min(n++,5)*85):x.target.classList.remove('vem')})},{rootMargin:'0px 0px -7% 0px',threshold:.04});
+alvos.forEach(e=>vigia.observe(e));
+// quem navega por teclado nunca foca em algo invisível
+document.addEventListener('focusin',e=>{const v=e.target.closest('.vem');if(v)mostra(v)})}

@@ -267,3 +267,18 @@ strong{font-weight:680;color:var(--tinta)}.esc strong,.card.esc strong,.bt stron
 @media(max-width:1000px){.rsg{grid-template-columns:minmax(0,1fr)}.rst ul{grid-template-columns:repeat(3,minmax(0,1fr))}.rsp{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(clamp(20px,4.4vw,64px)*-1);padding:4px clamp(20px,4.4vw,64px) 22px;scrollbar-width:none}.rsp::-webkit-scrollbar{display:none}.rsp button{flex:0 0 min(360px,84vw);scroll-snap-align:center}}
 @media(max-width:620px){.rsl ol{grid-template-columns:minmax(0,1fr);gap:22px}.rst ul{grid-template-columns:minmax(0,1fr)}.card.rst .num{font-size:104px}.prv div{grid-template-columns:minmax(0,1fr)}.prv{padding:20px}}
 @media(max-width:1000px){.sc.rsd{grid-template-columns:minmax(0,1fr)}}@media(max-width:620px){.rsd ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* entrada das páginas e dos elementos */
+.anima{--ini:1.6s}
+@media(prefers-reduced-motion:no-preference){
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:some .38s ease both;z-index:1;mix-blend-mode:normal}::view-transition-new(root){animation:none;mix-blend-mode:normal}
+.js main>:is(.abre,.cab),.js article>.cab{animation:chega 1s var(--ini,0s) cubic-bezier(.2,.75,.2,1) backwards}
+.js main>:is(.abre,.cab)+*,.js article>.cab+*{animation:chega 1s calc(var(--ini,0s) + .32s) cubic-bezier(.2,.75,.2,1) backwards}
+.js .topo .w{animation:desce .8s calc(var(--ini,0s) + .25s) cubic-bezier(.2,.75,.2,1) backwards}
+.js :is(.abre,.cab) :is(.mig,h1,.p,.sub,.meta,.acoes,.falas,.form),.js .cab .g2 .bt{animation:chega .9s calc(var(--ini,0s) + var(--a,.18s)) cubic-bezier(.2,.75,.2,1) backwards}
+:is(.abre,.cab) :is(h1){--a:.26s}:is(.abre,.cab) :is(.p,.sub){--a:.36s}:is(.abre,.cab) :is(.acoes,.meta,.g2 .bt,.falas,.form){--a:.46s}
+.js:not(.anima) .ct{animation:pousa .8s calc(.65s + var(--i)*.16s) cubic-bezier(.2,.8,.2,1) both}
+.js .vem{opacity:0}
+}
+@keyframes chega{from{opacity:0;transform:translateY(28px)}}@keyframes desce{from{opacity:0;transform:translateY(-16px)}}@keyframes some{to{opacity:0}}
+@media print{.vem{opacity:1!important}}
