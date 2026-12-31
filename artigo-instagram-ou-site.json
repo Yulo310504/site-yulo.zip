@@ -1,0 +1,118 @@
+{
+  "status": "publicado",
+  "data": "2026-12-30",
+  "slug": "instagram-ou-site",
+  "criado": 3,
+  "titulo": "Instagram ou site: *o que vem primeiro* pra quem atende na saúde?",
+  "desc": "O Instagram mostra seu dia a dia. O site explica com calma. Veja quando cada um ajuda e por onde começar.",
+  "tec": "sp",
+  "foto": "celular",
+  "res": [
+    "O Instagram encontra **quem está distraído**",
+    "O site recebe **quem está procurando**",
+    "Sem nenhum dos dois, comece pelo **Perfil no Google** e uma página simples"
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "t": "“Eu já tenho Instagram. Pra que eu vou querer um site?”\n\nÉ a pergunta que eu mais escuto, e ela faz sentido. O Instagram funciona, dá resposta rápida e todo mundo está lá. Só que ele e o site **cumprem papéis diferentes** na cabeça do paciente."
+    },
+    {
+      "tipo": "comparacao",
+      "a": {
+        "ico": "camera",
+        "titulo": "No Instagram",
+        "itens": [
+          "A pessoa estava vendo outra coisa",
+          "O post aparece e passa",
+          "Ela cria afinidade com você"
+        ]
+      },
+      "b": {
+        "ico": "globe",
+        "titulo": "No site",
+        "itens": [
+          "A pessoa está procurando ajuda",
+          "A página continua no lugar",
+          "Ela entende e decide marcar"
+        ]
+      }
+    },
+    {
+      "tipo": "titulo",
+      "t": "O Instagram encontra quem está distraído"
+    },
+    {
+      "tipo": "texto",
+      "t": "A pessoa está rolando a tela na fila do mercado quando o seu post aparece. Ela ri, se reconhece e talvez te siga. É um ótimo lugar pra **criar afinidade**.\n\nO problema vem depois. Se ela quiser saber **como funciona a primeira consulta**, vai precisar procurar nos destaques, voltar vários posts ou te chamar no direct pra perguntar."
+    },
+    {
+      "tipo": "titulo",
+      "t": "O site recebe quem está procurando"
+    },
+    {
+      "tipo": "texto",
+      "t": "Agora imagina outra pessoa, que acabou de digitar “psicóloga em Vitória da Conquista”. Ela tem uma necessidade e **quer comparar opções**. Nesse momento, uma página organizada responde mais rápido do que um feed."
+    },
+    {
+      "tipo": "foto",
+      "foto": "lupa"
+    },
+    {
+      "tipo": "texto",
+      "t": "Em poucos segundos, ela precisa encontrar **quatro respostas**:"
+    },
+    {
+      "tipo": "cartoes",
+      "itens": [
+        {
+          "ico": "user",
+          "titulo": "",
+          "t": "**Quem é você** e onde atende"
+        },
+        {
+          "ico": "heart-pulse",
+          "titulo": "",
+          "t": "**O que você trata**, com palavras simples"
+        },
+        {
+          "ico": "messages-square",
+          "titulo": "",
+          "t": "**Como funciona** a primeira consulta"
+        },
+        {
+          "ico": "calendar-check",
+          "titulo": "",
+          "t": "**Como marcar** um horário"
+        }
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "t": "Então, por onde começar?"
+    },
+    {
+      "tipo": "texto",
+      "t": "Se você ainda não tem nenhum dos dois, comece pelo **Perfil da Empresa no Google** e por uma página simples. Eles atendem quem já está procurando. Depois, use o Instagram pra que mais gente te conheça.\n\nSe o seu Instagram já anda bem, o site vira **o destino do link da bio**. O post desperta a curiosidade, e a página termina a conversa."
+    },
+    {
+      "tipo": "titulo",
+      "t": "Um teste de dois minutos"
+    },
+    {
+      "tipo": "destaque",
+      "ico": "timer",
+      "cor": "st esc",
+      "t": "Pede pra alguém que não te conhece abrir o seu perfil e responder:",
+      "itens": [
+        "O que essa pessoa faz?",
+        "Pra quem ela atende?",
+        "Como eu marco?"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "t": "Se a pessoa demorar pra responder, **o seu paciente também demora**."
+    }
+  ]
+}

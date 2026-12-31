@@ -1,0 +1,103 @@
+{
+  "status": "publicado",
+  "data": "2026-12-30",
+  "slug": "o-que-o-paciente-pesquisa",
+  "criado": 1,
+  "titulo": "O que o paciente digita *no Google às 23h47*",
+  "desc": "Aprenda a escrever o seu site com as palavras que o paciente usa quando procura ajuda, sem perder a precisão técnica.",
+  "tec": "sm esc",
+  "foto": "relogio",
+  "res": [
+    "O paciente digita **o que sente**, e raramente o nome técnico",
+    "As palavras dele já estão **no seu WhatsApp**",
+    "**Comece pela queixa** e apresente o termo depois"
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "t": "De madrugada, ninguém pesquisa “dispneia”. A pessoa digita **“falta de ar quando deito”**.\n\nEssa distância entre o seu vocabulário e o do paciente decide se ele vai **se reconhecer na sua página** ou fechar a aba."
+    },
+    {
+      "tipo": "tabela",
+      "ca": "O paciente digita",
+      "cb": "Você escreve",
+      "linhas": [
+        {
+          "a": "falta de ar",
+          "b": "dispneia"
+        },
+        {
+          "a": "azia",
+          "b": "pirose"
+        },
+        {
+          "a": "dor de cabeça",
+          "b": "cefaleia"
+        },
+        {
+          "a": "pressão alta",
+          "b": "hipertensão arterial"
+        }
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "t": "Onde encontrar as palavras dele"
+    },
+    {
+      "tipo": "texto",
+      "t": "Você já tem esse material. Ele está **nas mensagens que chegam todos os dias**."
+    },
+    {
+      "tipo": "passos",
+      "itens": [
+        "Abra as **últimas vinte conversas** de pacientes novos.",
+        "Copie **a primeira frase** de cada um, do jeito que veio e **sem nenhum dado que identifique a pessoa**.",
+        "**Junte as parecidas.** As que mais se repetem merecem um espaço no site."
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "t": "Como misturar com o termo técnico"
+    },
+    {
+      "tipo": "texto",
+      "t": "**Comece pela queixa** e apresente o nome técnico em seguida:"
+    },
+    {
+      "tipo": "citacao",
+      "t": "“Falta de ar, que na consulta a gente chama de dispneia, pode ter várias causas.”"
+    },
+    {
+      "tipo": "texto",
+      "t": "O paciente se sente entendido, e **o Google entende o assunto**.\n\nNo site da [Dra. Charliana Uchôa](/projetos/dra-charliana-uchoa), essa ideia virou uma seção inteira: de um lado, **o que a pessoa sente**; do outro, **o que pode estar por trás**."
+    },
+    {
+      "tipo": "titulo",
+      "t": "Cuidado com o diagnóstico pela tela"
+    },
+    {
+      "tipo": "texto",
+      "t": "O texto orienta e convida pra uma avaliação. Ele **não substitui a consulta**, e vale deixar isso claro com gentileza."
+    },
+    {
+      "tipo": "destaque",
+      "ico": "shield-check",
+      "cor": "sp",
+      "t": "**“Se isso acontece com frequência, marque uma avaliação”** funciona melhor do que uma lista assustadora de doenças.",
+      "itens": []
+    },
+    {
+      "tipo": "titulo",
+      "t": "Pra começar hoje"
+    },
+    {
+      "tipo": "foto",
+      "foto": "caneta"
+    },
+    {
+      "tipo": "texto",
+      "t": "Escolha **a pergunta que você mais respondeu nesta semana**. Escreva a resposta como se fosse um áudio curto, leia em voz alta e **corte o que você não falaria**. Pronto, esse já é o primeiro texto do seu site."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "status": "publicado",
+  "data": "2026-12-30",
+  "slug": "quanto-custa-um-site-profissional-da-saude",
+  "criado": 2,
+  "titulo": "Quanto custa um site pra profissional da saúde, e *o que muda o preço*",
+  "desc": "De construtores prontos a projetos sob medida: entenda o que está por trás do valor de um site para psicólogos, nutris, médicos e dentistas.",
+  "tec": "st esc",
+  "foto": "moedas",
+  "res": [
+    "**Textos, páginas e projeto próprio** mudam o valor",
+    "Pergunte quanto custa **o segundo ano**",
+    "Confira se o **domínio fica no seu nome**"
+  ],
+  "blocos": [
+    {
+      "tipo": "texto",
+      "t": "Dois orçamentos chegam no mesmo dia. Um custa **cinco vezes o outro**, e os dois dizem “site profissional”. Como comparar?"
+    },
+    {
+      "tipo": "titulo",
+      "t": "O que o mercado cobra"
+    },
+    {
+      "tipo": "texto",
+      "t": "Uma apuração publicada em outubro de 2026 encontrou estes valores de **sites para psicólogos**:"
+    },
+    {
+      "tipo": "valores",
+      "itens": [
+        {
+          "titulo": "R$ 500 a R$ 3.000",
+          "t": "Com freelancers"
+        },
+        {
+          "titulo": "A partir de R$ 699,90",
+          "t": "Com agências, mais a mensalidade"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "t": "Os números são da [HealthLand](https://healthland.com.br/sites/quanto-custa/psicologo), que também vende sites. Vale ler como referência e **pedir mais de um orçamento**."
+    },
+    {
+      "tipo": "titulo",
+      "t": "O que muda o valor"
+    },
+    {
+      "tipo": "cartoes",
+      "itens": [
+        {
+          "ico": "pen-line",
+          "titulo": "Quem escreve os textos",
+          "t": "Se essa parte ficar com você, o preço cai, e **o trabalho muda de mãos**."
+        },
+        {
+          "ico": "layers",
+          "titulo": "Quantas páginas existem",
+          "t": "Uma página única resolve muita coisa. Várias ajudam a **aparecer em buscas diferentes**."
+        },
+        {
+          "ico": "palette",
+          "titulo": "Molde ou projeto próprio",
+          "t": "No molde, você se adapta ao espaço. No projeto próprio, ele nasce **do seu jeito de atender**."
+        },
+        {
+          "ico": "wrench",
+          "titulo": "O que acontece depois",
+          "t": "Hospedagem, ajustes e acompanhamento podem estar inclusos ou **virar mensalidade**."
+        }
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "t": "Perguntas pra fazer antes de fechar"
+    },
+    {
+      "tipo": "texto",
+      "t": "Leva essa lista pra conversa e **marca o que já foi respondido**."
+    },
+    {
+      "tipo": "checklist",
+      "itens": [
+        "O domínio vai ficar **no meu nome**?",
+        "Quanto eu pago **no segundo ano**?",
+        "**Os textos** estão inclusos?",
+        "**Quem ajusta** se eu mudar de endereço ou horário?",
+        "Posso ver **um site parecido** que já está no ar?"
+      ]
+    },
+    {
+      "tipo": "titulo",
+      "t": "Agora dá pra comparar"
+    },
+    {
+      "tipo": "texto",
+      "t": "Com essas respostas na mão, os dois orçamentos ficam comparáveis. Às vezes **o mais barato atende bem**. Em outras, ele só deixou a parte difícil pra você."
+    }
+  ]
+}

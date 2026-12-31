@@ -1,0 +1,123 @@
+[
+  {
+    "slug": "dra-vanessa-cipriano",
+    "nome": "Dra. Vanessa Cipriano",
+    "area": "Pneumologista em Santos/SP e online",
+    "prof": "medicos",
+    "titulo": "Um site pra quem chega *sem fôlego*",
+    "desc": "Como o site da pneumologista Dra. Vanessa Cipriano organiza sintomas, história e dúvidas pra receber o paciente antes da consulta.",
+    "cor": "p-va",
+    "link": "",
+    "foto": "vanessa-site",
+    "fx": [
+      {
+        "ico": "wind",
+        "t": "Sintomas com as palavras do paciente"
+      },
+      {
+        "ico": "heart-pulse",
+        "t": "A história dela antes do currículo"
+      },
+      {
+        "ico": "circle-help",
+        "t": "Onze dúvidas já respondidas"
+      }
+    ],
+    "blocos": [
+      {
+        "titulo": "Quem está sem ar procura “falta de ar”",
+        "t": "Ninguém acorda de madrugada e digita “dispneia”. Por isso, os sintomas ficam ao lado das doenças, **com o nome que o paciente usa em casa**.",
+        "foto": "vanessa-sintomas"
+      },
+      {
+        "titulo": "Antes do currículo, a história",
+        "t": "Tudo começou em casa, com a asma grave do irmão dela. Quando o paciente lê isso, entende **por que ela escolheu cuidar de pulmão**.",
+        "foto": "vanessa-historia"
+      },
+      {
+        "titulo": "A dúvida da madrugada já tem resposta",
+        "t": "Onze perguntas explicadas em **linguagem simples**. O paciente chega à primeira mensagem sabendo o básico, e a conversa anda.",
+        "foto": "vanessa-duvidas"
+      }
+    ]
+  },
+  {
+    "slug": "dra-charliana-uchoa",
+    "nome": "Dra. Charliana Uchôa",
+    "area": "Gastroenterologista e endoscopista",
+    "prof": "medicos",
+    "titulo": "Um site pra quem ouviu *“seus exames estão ok”*",
+    "desc": "O site da gastroenterologista Dra. Charliana Uchôa acolhe quem já passou por consultas e exames e continua sem resposta.",
+    "cor": "p-ch",
+    "link": "",
+    "foto": "charliana-site",
+    "fx": [
+      {
+        "ico": "activity",
+        "t": "“Você sente” ao lado de “talvez seja”"
+      },
+      {
+        "ico": "hand-heart",
+        "t": "O que esperar da consulta"
+      },
+      {
+        "ico": "circle-help",
+        "t": "Dez dúvidas resolvidas"
+      }
+    ],
+    "blocos": [
+      {
+        "titulo": "A pessoa sente. O site ajuda a dar nome",
+        "t": "“Inchaço”, “azia”, “intestino preso”. **As palavras do paciente** ficam ao lado do que pode estar por trás, sempre com o convite pra investigar em consulta.",
+        "foto": "charliana-sente"
+      },
+      {
+        "titulo": "Um rosto e, ao lado, o que esperar da consulta",
+        "t": "Cinco linhas respondem à pergunta que quase ninguém faz em voz alta: **“vai ser diferente dessa vez?”**",
+        "foto": "charliana-consulta"
+      },
+      {
+        "titulo": "Dez dúvidas resolvidas sem espera na recepção",
+        "t": "Convênio, atendimento online, primeira consulta. Tudo respondido antes do contato.",
+        "foto": "charliana-duvidas"
+      }
+    ]
+  },
+  {
+    "slug": "dra-beatriz-ribas",
+    "nome": "Dra. Beatriz Ribas",
+    "area": "Dentista em Brumado/BA",
+    "prof": "dentistas",
+    "titulo": "Delicadeza que aparece *já na primeira tela*",
+    "desc": "O site da dentista Dra. Beatriz Ribas, de Brumado/BA, une tipografia elegante e tratamentos explicados de forma simples.",
+    "cor": "p-be",
+    "link": "https://dra-beatriz-ribas.vercel.app",
+    "foto": "beatriz-site",
+    "fx": [
+      {
+        "ico": "smile",
+        "t": "Cada tratamento em duas linhas"
+      },
+      {
+        "ico": "map-pin",
+        "t": "Cidade e registro na primeira tela"
+      },
+      {
+        "ico": "gem",
+        "t": "Tipografia com a elegância dela"
+      }
+    ],
+    "blocos": [
+      {
+        "titulo": "Quem é, o que faz e onde atende",
+        "t": "**Nome, tratamentos, cidade e registro** aparecem antes de rolar a página. Quem procura dentista em Brumado se localiza em poucos segundos.",
+        "foto": "beatriz-site"
+      },
+      {
+        "titulo": "Cada tratamento em duas linhas",
+        "t": "Ortodontia, lentes em resina, clareamento e clínica geral, explicados **sem termo difícil**. Embaixo de cada um, o caminho pra agendar.",
+        "foto": "beatriz-secao"
+      }
+    ]
+  }
+]

@@ -1,0 +1,217 @@
+{
+  "poltrona": {
+    "arq": "consultorio-psicologia-poltrona.webp",
+    "peq": "consultorio-psicologia-poltrona-720.webp",
+    "w": 1440,
+    "h": 960,
+    "alt": "Consultório acolhedor, com uma poltrona clara perto da janela",
+    "x": 62,
+    "y": 50
+  },
+  "maca": {
+    "arq": "nutricionista-cortando-mamao.webp",
+    "peq": "nutricionista-cortando-mamao-720.webp",
+    "w": 1440,
+    "h": 960,
+    "alt": "Mãos cortando mamão sobre uma tábua, em uma mesa de café da manhã",
+    "x": 42,
+    "y": 50
+  },
+  "esteto": {
+    "arq": "medico-conversando-com-paciente.webp",
+    "peq": "medico-conversando-com-paciente-720.webp",
+    "w": 1440,
+    "h": 960,
+    "alt": "Médico conversando com um paciente à mesa",
+    "x": 34,
+    "y": 50
+  },
+  "dente": {
+    "arq": "sorriso-espontaneo-dentista.webp",
+    "peq": "sorriso-espontaneo-dentista-720.webp",
+    "w": 1440,
+    "h": 960,
+    "alt": "Mulher sorrindo de forma espontânea",
+    "x": 62,
+    "y": 50
+  },
+  "calend": {
+    "arq": "agenda-prazo-sete-dias.webp",
+    "peq": "agenda-prazo-sete-dias-720.webp",
+    "w": 1440,
+    "h": 960,
+    "alt": "Agenda aberta sobre a mesa",
+    "x": 62,
+    "y": 50
+  },
+  "caneta": {
+    "arq": "escrita-textos-para-site.webp",
+    "peq": "escrita-textos-para-site-720.webp",
+    "w": 1440,
+    "h": 960,
+    "alt": "Mão escrevendo em um caderno com caneta-tinteiro",
+    "x": 52,
+    "y": 50
+  },
+  "aviao": {
+    "arq": "cortina-leve-janela.webp",
+    "peq": "cortina-leve-janela-720.webp",
+    "w": 1440,
+    "h": 960,
+    "alt": "Cortina leve balançando na janela",
+    "x": 62,
+    "y": 50
+  },
+  "conversa": {
+    "arq": "conversa-com-cafe.webp",
+    "peq": "conversa-com-cafe-720.webp",
+    "w": 1440,
+    "h": 960,
+    "alt": "Duas pessoas conversando com café",
+    "x": 66,
+    "y": 50
+  },
+  "projeto": {
+    "arq": "mesa-webdesigner-rascunhos.webp",
+    "peq": "mesa-webdesigner-rascunhos-720.webp",
+    "w": 1440,
+    "h": 960,
+    "alt": "Mesa com notebook e rascunhos de site",
+    "x": 60,
+    "y": 50
+  },
+  "lupa": {
+    "arq": "mulher-pesquisando-no-celular.webp",
+    "peq": "mulher-pesquisando-no-celular-720.webp",
+    "w": 1440,
+    "h": 960,
+    "alt": "Mulher pesquisando no celular perto da janela",
+    "x": 40,
+    "y": 50
+  },
+  "celular": {
+    "arq": "celular-na-mao.webp",
+    "peq": "celular-na-mao-720.webp",
+    "w": 1440,
+    "h": 960,
+    "alt": "Mão segurando um celular em um café",
+    "x": 52,
+    "y": 50
+  },
+  "moedas": {
+    "arq": "orcamento-calculadora-cafe.webp",
+    "peq": "orcamento-calculadora-cafe-720.webp",
+    "w": 1440,
+    "h": 960,
+    "alt": "Caderno de orçamento, calculadora e café",
+    "x": 62,
+    "y": 50
+  },
+  "relogio": {
+    "arq": "paciente-no-celular-a-noite.webp",
+    "peq": "paciente-no-celular-a-noite-720.webp",
+    "w": 1440,
+    "h": 960,
+    "alt": "Mulher deitada, iluminada pela tela do celular à noite",
+    "x": 32,
+    "y": 50
+  },
+  "yulo-meira": {
+    "arq": "yulo-meira.webp",
+    "w": 870,
+    "h": 750,
+    "alt": "Yulo Meira de camisa azul, sorrindo, em frente a uma igreja",
+    "x": 50,
+    "y": 50
+  },
+  "vanessa-site": {
+    "arq": "vanessa-site.webp",
+    "w": 1000,
+    "h": 2885,
+    "alt": "Site de Dra. Vanessa Cipriano",
+    "x": 50,
+    "y": 0,
+    "tela": true
+  },
+  "vanessa-sintomas": {
+    "arq": "vanessa-sintomas.webp",
+    "w": 1100,
+    "h": 634,
+    "alt": "Seção do site com doenças e sintomas pulmonares, como asma, falta de ar e tosse crônica",
+    "x": 50,
+    "y": 0,
+    "tela": true
+  },
+  "vanessa-historia": {
+    "arq": "vanessa-historia.webp",
+    "w": 1100,
+    "h": 818,
+    "alt": "Seção Quem sou eu, com a foto e a história da Dra. Vanessa",
+    "x": 50,
+    "y": 0,
+    "tela": true
+  },
+  "vanessa-duvidas": {
+    "arq": "vanessa-duvidas.webp",
+    "w": 1100,
+    "h": 512,
+    "alt": "Lista de perguntas frequentes sobre doenças pulmonares e teleconsulta",
+    "x": 50,
+    "y": 0,
+    "tela": true
+  },
+  "charliana-site": {
+    "arq": "charliana-site.webp",
+    "w": 800,
+    "h": 2504,
+    "alt": "Site de Dra. Charliana Uchôa",
+    "x": 50,
+    "y": 0,
+    "tela": true
+  },
+  "charliana-sente": {
+    "arq": "charliana-sente.webp",
+    "w": 1100,
+    "h": 659,
+    "alt": "Duas colunas: Você sente, com sintomas, e E talvez seja, com possíveis causas",
+    "x": 50,
+    "y": 0,
+    "tela": true
+  },
+  "charliana-consulta": {
+    "arq": "charliana-consulta.webp",
+    "w": 1100,
+    "h": 645,
+    "alt": "Foto da Dra. Charliana ao lado de cinco pontos sobre o atendimento",
+    "x": 50,
+    "y": 0,
+    "tela": true
+  },
+  "charliana-duvidas": {
+    "arq": "charliana-duvidas.webp",
+    "w": 1100,
+    "h": 917,
+    "alt": "Perguntas frequentes sobre atendimento, convênios e exames",
+    "x": 50,
+    "y": 0,
+    "tela": true
+  },
+  "beatriz-site": {
+    "arq": "beatriz-site.webp",
+    "w": 1200,
+    "h": 749,
+    "alt": "Site de Dra. Beatriz Ribas",
+    "x": 50,
+    "y": 0,
+    "tela": true
+  },
+  "beatriz-secao": {
+    "arq": "beatriz-secao.webp",
+    "w": 1100,
+    "h": 682,
+    "alt": "Seção de tratamentos com quatro cartões e links de agendamento",
+    "x": 50,
+    "y": 0,
+    "tela": true
+  }
+}
