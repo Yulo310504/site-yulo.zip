@@ -210,7 +210,7 @@ async function telaPaginas() {
 
 /* ---------- ajustes ---------- */
 function telaAjustes() {
-  aberto = null; const s = E.site; tela.replaceChildren(cabeca('Ajustes', 'Valem pro site inteiro.'), el('div', { class: 'ed' }, el('section', { class: 'cx g' }, formula(s, [['zap', { r: 'Número do WhatsApp', d: 'Só números, com 55 e DDD. Exemplo: 5573981581414' }], ['insta', { r: 'Usuário do Instagram', d: 'Sem o @.' }], ['orcamento', { t: 'simples', r: 'Mensagem do botão “Pedir meu orçamento”', rows: 3 }]], () => { s.zap = s.zap.replace(/\D/g, ''); s.insta = s.insta.replace(/^@/, '').trim(); barra() })),
+  aberto = null; const s = E.site; tela.replaceChildren(cabeca('Ajustes', 'Valem pro site inteiro.'), el('div', { class: 'ed' }, el('section', { class: 'cx g' }, formula(s, [['zap', { r: 'Número do WhatsApp', d: 'Só números, com 55 e DDD. Exemplo: 5573981581414' }], ['insta', { r: 'Usuário do Instagram', d: 'Sem o @.' }], ['orcamento', { t: 'simples', r: 'Mensagem do botão “Pedir meu orçamento”', rows: 3 }], ['google', { r: 'Verificação do Google Search Console', dado: '<meta name="google-site-verification" …>', d: 'Cole a etiqueta HTML inteira que o Google mostra. Depois publique e clique em Verificar.' }]], () => { s.zap = s.zap.replace(/\D/g, ''); s.insta = s.insta.replace(/^@/, '').trim(); barra() })),
     el('section', { class: 'cx g' }, el('h2', { style: 'font:400 23px/1.15 Instrument,serif' }, 'Bom saber'), ['Cada publicação fica guardada no GitHub. Se algo sair errado, dá pra voltar em Deployments, na Vercel, com “Instant Rollback”.', 'As perguntas do diagnóstico têm pontuação e ficam no código, em build.mjs.', 'Pra trocar sua senha, mude ADMIN_SENHA na Vercel e publique de novo. Os aparelhos conectados saem na hora.'].map(t => el('p', { style: 'color:var(--suave)' }, t)))));
 }
 
@@ -222,6 +222,7 @@ function barra() {
 async function publica() {
   const arquivos = {}; E.projetos = E.projetos.filter(p => p.slug || !p.novo); const s = E.site;
   if (!/^\d{12,13}$/.test(s.zap)) throw Error('O WhatsApp precisa ter 55, DDD e número, só com dígitos.'); if (!/^[\w.]{1,40}$/.test(s.insta)) throw Error('Confira o usuário do Instagram.');
+  if (s.google?.trim() && !/[\w-]{20,}/.test(s.google.replace('google-site-verification', ''))) throw Error('O código do Google parece incompleto. Copie a etiqueta HTML inteira.');
   const vistos = new Set(); for (const p of E.projetos) { const n = semMarca(p.nome) || 'novo projeto'; if (!p.slug || vistos.has(p.slug)) throw Error(`O projeto “${n}” precisa de um nome que não se repita.`); vistos.add(p.slug); if (!p.oculto && (!semMarca(p.titulo) || !semMarca(p.desc))) throw Error(`Falta o título ou a descrição em “${n}”.`); if (p.link && !/^https?:\/\/\S+$/.test(p.link)) throw Error(`O endereço de “${n}” precisa começar com https://`) }
   if (E.projetos.every(p => p.oculto)) throw Error('Deixe pelo menos um projeto aparecendo.');
   const pj = limpaProj(E.projetos); if (!igual(limpaProj(S.projetos), pj)) arquivos['projetos.json'] = pj; if (!igual(S.site, s)) arquivos['site.json'] = s;
